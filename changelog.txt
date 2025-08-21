@@ -72,6 +72,18 @@ Balance​
     Agrarian Villages district specialization now grants 75 farmers and 75 traders jobs per district (up from 50 of each) all cases
     Harmonised triggers for draw weights for farming technologies
     Halved the benefits from mutagenic spas/lubrication basins civics and doubled the penalties.
+    Increased job weight for genomic researchers
+    Knights of the Toxic God balancing:
+        Knight Jobs now receive a 15% base upkeep increase everytime they unlock a quest reward that increases their base unity or research output
+        The impact of knight jobs on the speed of the Quest situation has been reduced from 0.5 to 0.2
+        Squire jobs now also grant a slight increase to the upkeep of Knight jobs
+    The Environmental Integration tradition now gives a maximum habitability of 175% for species with the Mutagenic Habitability trait by default.
+    Mutation Authorities now allow all Organic species to reach a maximum habitability of 175%.
+    Mutation Authorities combined with the Environmental Integration tradition now allow all Organic species to reach a maximum habitability of 250%.
+    Halved the effects of Species Genetic Purity for the following: Job Efficiency (Eugenic Hierarchy), Happiness (Phenotypical Autonomy), Trade (Organic Syndicate), Unity (Purity Paradigm), Leader Lifespan and XP Gain (Biotic Dominion and Phenotypical Autonomy), Council Agenda Speed (Eugenic Hierarchy).
+    Increased the Trade per 100 Pops from the Spare Organs trait for Organ Usury to 0.5
+    Basic Cloaking Field Generator no longer require exotic gases
+    Advanced Cloaking Fields technology now requires access to exotic gases
 
 Bugfix​
 
@@ -177,6 +189,14 @@ Bugfix​
     Fix Happiness modifier from Factions not always being applied
     Fixed Penal Colony giving the non-existant "Warden" job. Instead it gives enforcers per pops.
     Ships gained from the Cultist event ship will no longer be unable to be destroyed.
+    Fixed progenitor hive debuff applying for lacking offspring if the nest is in a district where the workforce automated district
+    Colossi equipped with the Devolving Beam can no longer target Contingency Worlds if you lack the Archaeo-Engineers AP.
+    Living Metal Mega-Construction Insight empire modifier no longer shows a placeholder icon.
+    Fixed AI weights for determining if a job was amenities focused or not.
+    When reverse-engineering minor artifacts, the Affluence Emporium, Omnivident Administration, and Robot Manufacturing Nexus are blocked for empires that cannot construct them
+    The tooltip for the Shattered Ring origin now explicitly tells the player about the habitability decreasing blockers.
+    Fixed issues with industrial job refinery modifiers.
+    Fixed Flash Forge Hyper Relay not working.
 
 AI​
 
@@ -202,6 +222,7 @@ AI​
     AIs now have distinct advanced and endgame economic plans that focus largely on Research, Naval Capacity, and whatever it is they use to build ships.
     The AI is less enthusiastic about building Storm related buildings.
     Fixed Reanimators and Bio-repurposing custom debris
+    Reworked how the AI calculates shipyards, if all their shipyards get occupied during a war they will attempt to build a new one when next building a starbase.
 
 Stability and Performance​
 
@@ -258,6 +279,8 @@ UI​
     Fixed some inconsistent highlighting in tooltips of the topbar
     Large species selection buttons in the species list will no work even when hovering over some other tooltip triggering UI element inside the button.
     Reduced modifier calculations on ships
+    Fixed some inconsistent highlighting in tooltips of the topbar
+    Fix Prev/Next Planet and Move Capital buttons not always updating correctly in the Planet view
 
 Modding​
 
@@ -285,5 +308,7 @@ Modding​
     No longer check prerequisites for traits in create leader effects (except for random traits).
     Re-added support for "add_trait = <trait>" syntax for leaders.
     Added divide_over_pop_groups support for triggered planet modifiers. So that modifiers can be used that apply for the pops instead of always being divided by the pop groups
+    Added automated_workforce support to the num_assigned_jobs trigger
+    Added the habitability_ceil_uncapped_add modifier, allowing species that benefit from the species_has_uncapped_habitability_on_planet game rule to have habitability above the HABITABILITY_CEIL_UNCAPPED define.
 
 
