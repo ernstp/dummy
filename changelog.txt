@@ -1,0 +1,278 @@
+
+Improvement​
+
+    Significant quality of life and system changes to Wilderness empires.
+        To prevent issues with biomass not being available on planets due to construction, all Wilderness jobs are now automatically worked without requiring biomass. These jobs are worked by your primary species.
+        Jobs for Wilderness are now also properly represented instead of being worked by a single pop with massive workforce bonuses, you now see exactly how the job is worked, and the sliders are also now usable to customize how much of each job will be worked.
+        These changes are intended to prevent situations where some jobs would go unworked, make Wilderness less bug-prone, and are intended to give you more control over your economy in deficit situations.
+    Grown pops now spawn in a default stratum and job (like “Civilian”) instead of being unemployed their parents' stratum
+    Planetary Automation no longer actively tries to keep some civilians around.
+    Improved planet modifier tooltips so they display a better source than "From Buildings”
+    The Technological Ascendancy AP now unlocks research policies allowing you to increase the draw weight for technology categories
+    Added Research Restriction policies, allowing you to massively reduce the chance of drawing dangerous technologies (for example if you want to use automated research without researching these technologies).
+        Added the Refactored Restrictions to the Ethical Guideline Refactoring GalCom resolution, which increases the draw chance for dangerous and rare technologies.
+        Added demands to the Technologist faction pertaining to Research Restriction policies.
+
+Balance​
+
+    The Arc Furnace no longer decreases in Mineral output as it increases Alloy output. The stages are now: 1m, 2m, 2m+1a, 2m+2a.
+    Updated the broadside stingers to correctly follow the 24-36-48 small slot-equivalency for their weapon slots. The youngest stage now has more medium slots but fewer large slots, while the adult and elder stages only have large slots.
+    The Cipher Mauler has given up two of its small weapon slots in exchange for two point defense slots
+    20% of the habitability ceiling reductions from Shattered Ring blockers have been moved to the more easily cleared Ancient Rubble blockers.
+    Shattered Ring Origin now starts with two additional Scrap Mining districts.
+    Various guardian space critter factions will now ignore ftl inhibitors.
+    The diplomacy tradition "The Federation" now also gives 25% progress in the Federation Code technology
+    The Holo-Museums acquired from the Curator enclave now swap Entertainers (or Evaluators) to Curators (or Curator Drones). These jobs produce Unity and Amenities, with each Holo-Museum adding additional job upkeep and output. Holo-Museums can now be constructed in research and resort specializations. Finally, these buildings are improved by the Archaeo-Engineers AP.
+    Galactic Curator civics also swap Entertainers (or Evaluators) to Curators (or Curator Drones)
+    Substantially increased the base Command Limit of fleets and most sources of Command Limit. We know you were going to doomstack those fleets anyway.
+    The Charismatic and Repugnant traits (and their robotic, cybernetic and overtuned equivalents) now additionally provide job efficiency modifiers for elite strata and bio-trophy jobs. Go forth and pamper the galaxy's most adorable creatures!
+    Decreased amenities granted by housing buildings
+    Reactor Boosters now give a percentage boost to reactor output.
+    Later growth stages of biological ships now have an inherent reactor output percentage boost.
+    Rebalanced trade policies for regular empires.
+        Wealth Creation: 50% Trade, 50% Energy.
+        Consumer Benefits: 50% Trade, 25% Consumer Goods, 25% Conversion Tax.
+        Marketplace of Ideas: 50% Trade, 25% Unity, 25% Conversion Tax.
+        Trade League: 50% Trade, 15% Energy, 15% Consumer Goods, 15% Unity, 5% Conversion Tax.
+        Holy Covenant: 50% Trade, 37.5% Unity, 12.5% Conversion Tax.
+        Mutual Aid: 25% Trade, 20% Energy, 20% Minerals, 20% Food, 15% Unity.
+    Strategic Resource and planetary special feature balancing:
+        Assorted planetary features that gave rare crystals or exotic gases from technicians now apply to miners or farmers respectively
+        Added new District Specializations for strategic resources and some special features:
+            Rare Crystal Extraction district specialization to Mining Districts
+            Volatile Motes Harvesting district specialization to Generator Districts
+            Exotic Gas Capture district specialization to Agricultural Districts
+            Central Spire district specialization for the Urban Districts of certain Relic Worlds
+        The industrial sector planetary feature on relic worlds now gives +6 farming district capacity
+        The Betharian Processing district specialization now gives additional miner jobs to the mining districts.
+        Reduced the strategic resources production of industrial jobs from refineries, chemical plants and crystal plants.
+        Reduced the strategic resources production of industrial jobs from ancient refineries.
+        Increased the minor artifact cost of the ancient refinery.
+        Increased strategic resource cost and upkeep for several research buildings.
+    Increased job weight for genomic researchers
+    Knights of the Toxic God balancing:
+        Knight Jobs now receive a 15% base upkeep increase whenever they unlock a quest reward that increases their base unity or research output
+        The impact of knight jobs on the speed of the Quest situation has been reduced from 0.5 to 0.2
+        Squire jobs now also grant a slight increase to the upkeep of Knight jobs
+    The Environmental Integration tradition now gives a maximum habitability of 175% for species with the Mutagenic Habitability trait by default (down from 200%).
+    Mutation Authorities now allow all Organic species to reach a maximum habitability of 175%.
+    Mutation Authorities combined with the Environmental Integration tradition now allow all Organic species to reach a maximum habitability of 250%.
+    Halved the effects of Species Genetic Purity for the following: Job Efficiency (Eugenic Hierarchy), Happiness (Phenotypical Autonomy), Trade (Organic Syndicate), Unity (Purity Paradigm), Leader Lifespan and XP Gain (Biotic Dominion and Phenotypical Autonomy), Council Agenda Speed (Eugenic Hierarchy).
+    Increased the Trade per 100 Pops from the Spare Organs trait for Organ Usury to 0.5
+    Basic Cloaking Field Generator no longer require exotic gases
+    Advanced Cloaking Fields technology now requires access to exotic gases
+    Some more polish for the Resort World
+    Nanotech research facilities now have a planet cap of 6.
+    Nanotech researcher job swaps now have innate nanite upkeep.
+    Nanotech research facilities now only affect engineering jobs.
+    The Situation Progress awarded for Evolutionary Predator Empires when they discover alien genetic material in events now increased the situation progress by 5%, 10% and, 20% rather than static values.
+    Slavery Updates for non-Slaver Guild empires: Unemployed Slaves intentionally do not demote into Civilians, but remain as Unemployed pops in the Worker stratum. They do not gain additional happiness penalties beyond those they already have due to being enslaved. Unemployed Slaves can now auto-migrate without requiring a Slave Processing or Transit Hub building. Slaves in Domestic Servitude will continue to take Servant jobs instead of becoming unemployed, but will not auto-migrate.
+    Increased the thresholds for "Rising Unemployment" events. Unemployed Slaves do not contribute to "Rising Unemployment" events. (They're not upset at not being forced into the mines.)
+    Added Coastal Hamlets district specialization for empires that are both Anglers and Agrarian Idyll. These give Angler, Pearl Diver and Trader jobs (35 jobs of each type) and accept both Agriculture and Urban buildings. The starting Aquaculture district specialization is replaced with this if you have Agrarian Idyll.
+    Subterranean Urbanization district specialization now grants 75 miner and 75 trader jobs per district (up from 50 of each)
+    Aquaculture district specialization now grants 75 angler and 75 pearl diver jobs per district (was 100 anglers)
+    Agrarian Villages district specialization now grants 75 farmers and 75 traders jobs per district (up from 50 of each) all cases
+    Harmonised triggers for draw weights for farming technologies
+
+Bugfix​
+
+    Fixed the Controlled Evolution achievement checking you had the pre-BioGenesis genetic ascension. Also made it check that the species that granted the achievement did in fact have genes.
+    Fix Slaver Guilds constantly reassigning slaves and never enslaving workers
+    Updated the ship role handling of the cosmogenesis biological ships
+    Cosmogenesis biological ships can now equip the unique components of the equivalent regular biological ships, excluding growth components.
+    Fixes building limit calculation that was causing incorrect removal of buildings.
+    Fallen Empire trade buildings should no longer self destruct
+    The Corporate Embassy now correctly gives trader jobs for Worker Coop empires
+    Fix to building limit logic that was destroying things like the Archaeostudies building.
+    Land Appropriation once again kicks pops off their planets and makes them into refugees.
+    Strategic resource maximum for invalid countries is now calculated as zero
+    Fixed edge cases where shipyards could have ships from the old owner in the construction queue after being taken over
+    If you change your civics but not your authority the Ruler Chips modifiers should no longer reset.
+    Synapse drones job modifier will use the correct icon in the building effect summary.
+    Jobs production modifier fix in nested tooltip for Serviles trait
+    Maze Harbingers now use the correct amount of naval capacity
+    The hive Sensorium building no longer mentions Evaluators
+    The effects of the Galactic Curator civic councilors (both regular and corporate) now apply to Entertainers
+    Fixed Integrated Preservation still giving modifiers to Evaluator jobs
+    Job swaps that require buildings on a planet now require the building to not be disabled.
+    Improved consistency with the tooltips for the Galactic Curator civics
+    Virtuality Machine Empires on Ringworlds should no longer get regular engineering or physicists jobs, only gestalt ones.
+    Behemoth empires that have become Ever Hungry will no longer get "Nice Guy" event options, such as not being allowed to space Reth Unddol.
+    Unrest.4200 will no longer generate descriptions that don't describe the planets.
+    Improved dead object database
+    Science ships can no longer continue progressing archaeological sites without a leader
+    Biomass and Neural Chip Processing and Unprocessing jobs now have unique names so it's easier to tell what's going on.
+    Fixed Workforce calculations.
+    Fix to Neural Chips in the Synaptic Lathe not functioning properly.
+    Planetary Logistic Deficits slider should now correctly apply.
+    Erudite trait now correctly applies to Leaders when gained through Adaptive Evolution
+    Fixed certain events not correctly creating buildings when initializing planets or otherwise changing AI controlled worlds.
+    Fixed unused portraits blocking custom prescripted countries from being considered for spawning
+    Fixed Pop group modifiers of Deposits not being handled
+    Fixed specimens not filling exhibits when room is made
+    Fixed bioships designs with the same name being exploitable
+    Fixed GDF alloy cost reduction not working
+    The Spare Organs species trait will no longer interfere with Envoy assignment. Death now relieves them from their duties.
+    Purging now properly disables regular pop upkeep because we really don't budget for the dead
+    Fleet that are fighting are no longer eligible for special project requirements
+    Civilians will now be properly used in the Lathe
+    Updated Synaptic Reinforcement and Industrial Maintenance edicts to account for 4.0 changes.
+    Robots no longer benefit from Cloning Vats
+    Fixed the Housing tooltip not correctly showing district modifiers
+    Fixed Buildings modifiers not being calculated at game start
+    Fixed some duplicated entries of haruspex occurring from spiritualist federations
+    Wilderness empires now have a fallback if their capital buildings are deleted during the monthly tick.
+    Updated the Chronicle Drones production tooltip to reflect that they no longer produce amenities.
+    The Lethal Ecosphere blocker will no longer require a technology to clear, cleaning up the technology view.
+    Leviathan Parades should now have the name of the beastie you killed in the title again.
+    Fixed a few more cases in which pops that should be bio-trophies weren't be pampered correctly (for example refugees that were insisting that they were being purged)
+    Pops resettled to the Synaptic Lathe should no longer retain any belief that they still belong to any social stratum that isn't being part of a computer
+    Stasis Wardens no longer scale their own or Civilian workforce into infinity and beyond
+    Dramatically increased the weight for Offspring Drones, meaning that your planets are more likely to employ them and avoid the negative modifier.
+    Fixed Pirate Events not spawning pirates
+    Artisan Drones now have a food upkeep instead of a mineral one if you have a Catalytic Processing Civic.
+    Fixed the space time anomaly saying it converted physicists into dimensional researchers.
+    Added volatile mote cost and upkeep for alloy reclamation plant.
+    Fixed progenitor hive debuff applying for lacking offspring if the nest is in a district where the workforce automated district
+    Colossi equipped with the Devolving Beam can no longer target Contingency Worlds if you lack the Archaeo-Engineers AP.
+    Living Metal Mega-Construction Insight empire modifier no longer shows a placeholder icon.
+    Fixed AI weights for determining if a job was amenities focused or not.
+    When reverse-engineering minor artifacts, the Affluence Emporium, Omnivident Administration, and Robot Manufacturing Nexus are blocked for empires that cannot construct them
+    The tooltip for the Shattered Ring origin now explicitly tells the player about the habitability decreasing blockers.
+    Fixed issues with industrial job refinery modifiers.
+    Fixed Flash Forge Hyper Relay not working.
+    Implemented loc fix for Warform recruitment dialogue uses "reparations" instead of "repairs"
+    fixed formatting issues in several tooltip text: Stalwart Network civic description, message in outliner for starbase upgrade, removed unnecessary quotation mark for research points
+    Fixed edge case with has_active_building Alien Zoo Building checks
+    Fixed some GalCom modifiers tooltips
+    Technocracy Civic now mentions you start the game with an additional Scientist
+    Fixed a case that would let people stack behemoth eggs on top of ruined ones
+    Luminary Leaders no longer get Backup Clones as they interfered with the Origin
+    Growth modifiers from Traits and Strata don't scale on Pop group size squared anymore
+    Multiple auto modding traits will now work together.
+    Fix ships with a jump drive being able to use bypasses they shouldn't and getting stuck
+    Fixed megastructure resource harvesting not always being shown even though it was happening
+    Fixed armor for biological ships displaying the regen values for shields in tooltips
+    Added a missing 'a' to a seven-year-old localization string.
+    Updated Synaptic Reinforcement and Industrial Maintenance edicts to account for 4.0 changes.
+    Fixed awoken Fallen Empires not expanding
+    The Nothing to See Here Achievement now requires you to have a cloaked military fleet in your enemies capital, a science ship will not do!
+    Fixed titans for biological shipsets sometimes not having ship names.
+    Improved AI budgeting of titans for biological shipsets.
+    Hard Reset Origin, "Machine of War" event text correctly references planet.
+    Fallen Empire robotic assembly techs now take into account your policy on robots
+    Fallen Empire robotic assembly techs now require you to have invented robomodding
+    Re-introduced the effect description for the Ministry of Acquisition, Energy, and Extraction
+    Getting the Genetic Entertainment event multiple times should now properly only generate 3 options.
+    Setting Slaves to Livestock should now force them into their new "job".
+    Slaves should be less likely to get stick in a "repurposing" job.
+    Unemployed Slaves should now appear in the Worker stratum as Unemployed Slaves instead of disappearing entirely.
+    The tooltip explaining automatic migration has been updated to the way it works in 4.0.
+    Fix Contingency not finishing off Planets after destroying starbases
+
+AI​
+
+    The AI should no longer occasionally just decide to stop building anything and wait for the sweet release of death.
+    Reduced the AI's love of hydroponic farms and other static job resource production buildings, and commercial nexuses.
+    AI is more likely to build Engineering, Physics, or Society Research modifying buildings if they have a specialization focusing on that research branch on the planet.
+    AI Shattered Ring empires will now actually clear their blockers to make use of their other habitable segments. They also favor the techs that are prerequisites for their shattered ring blockers.
+    AI Shattered Ring empires will wait a bit longer and space out their colonization of the other segments.
+    AI now has a better opinion of housing buildings and will not blow them up as often.
+    AI (and automatic tech selection in general) now more strongly favors techs that unlock District Specializations.
+    Reduced the "stickiness" of trade and urban designations on planets
+    The AI now has a greater preference for Cruisers and Battleships.
+    Adjusted AI priorities regarding research and trade targets.
+    The AI is no longer quite as gung-ho about Defense Privatization.
+    AI will no longer spam amenity buildings if it doesn't actually need them.
+    AI will no longer mix unity or trade district specializations with research or industrial specializations.
+    AI will now re-evaluate planet designations once per year.
+    Relaxed some restrictions regarding the AI building "flat job" buildings like Research Labs and Foundries.
+    The AI will now only build Research Specialization buildings on planets likely to have those types of researchers, but are more likely to do so than before.
+    The AI will only build more than two Strongholds on planets with a Fortress District Specialization.
+    AI Void Dwellers will now correctly budget alloys towards building Districts.
+    Fixed a bug where the AI would order fleets to follow one another, resulting in no fleet movement at all
+    AIs now have distinct advanced and endgame economic plans that focus largely on Research, Naval Capacity, and whatever it is they use to build ships.
+    The AI is less enthusiastic about building Storm related buildings.
+    Further refinements to late game economic plans.
+    Reworked how the AI calculates shipyards, if all their shipyards get occupied during a war they will attempt to build a new one when next building a starbase.
+
+Stability and Performance​
+
+    Fixed an OOS at reconnect related to the bureaucrat job
+    Fix OOS related to Specimens and Exhibits
+    Several OOS Fixes including one Num_Pop_Groups OOS
+    Fixed an OOS when a client uses a different language from the host
+    Fix CTD related to specimens
+    Fixed another OOS at reconnect
+    OOS fix related to bombardment and ground combat
+    Potential OOS fix related to Grand Archives
+    Fixed undefined behavior in planetary construction (potentially leading to CTDs and OOSs) of Districts and Zones as well as replacing/upgrading/repairing Buildings, Districts and Zones.
+    Fixed crash when using the "Alerts.ShowAll" console command.
+    Fixes OOS due to ship construction time is calculated to 0 on client but correct on server
+    Improved the logic that checks for hidden Cutholoids
+    Fixed OOS with ship positions due to combat.
+    Fixed biomass growth on_monthly being called for non-wilderness empires
+    Refactored parts of the Planet UI to improve performance, this likely has the greatest benefit for lower end machines
+    Improved Nascent Stage Logic by roughly 75%. Let your favorite gladiatorial beasts flourish!
+    The AI will no longer constantly be starting and canceling Arc Furnaces and Dyson Swarms
+    Minor improvement to refugee_effect
+    Minor improvement to handling modifiers
+    Memory leak fix from faulty pattern.
+    Optimized the script side calculations of biomass. Non Wilderness empires will no longer try to tally up their citizens as potential biomass reserves.
+    Fixed potential crash when finishing terraforming process
+
+UI​
+
+    Update Deposits when a blocker is cleared while Planet view is open
+    Centered the army icons to be in the middle on background
+    Habitability and Dig site no longer overlap each other in the Planet UI.
+    Pop amount in the Current Population does not overlap other elements when it has more than 2 digits anymore in Planet UI.
+    Pop Count of Pop Group in the Ressettlement Window does not overlap when it has more than 4 digits.
+    New icon for strange wormhole
+    Introduced min/max pitch settings for Ship model preview: It will no longer do sharp and unpredictable turns when turning the ship model around.
+    Pop Strata with no possible unemployment (like Civilians) hide the Unemployment values in collapsed planet jobs view
+    Improved District tooltips:
+        Hovering a district now shows the scaled and separated modifiers
+        Hovering the build button shows the values for a single district (this is what you'll gain)
+    Instead of being essentially omnipresent, the orange briefcase in the outliner now indicates that you have 500 or more Civilians + Unemployed pops on the planet. (100+ Unemployed pops should still override it with the red briefcase.)
+    Added alert settings to the settings menu.
+    Removed "Filter by Type" from message settings.
+    Fixed situation alerts showing the wrong severity based on current stage.
+    Fixed some inconsistent highlighting in tooltips of the topbar
+    Fix Prev/Next Planet and Move Capital buttons not always updating correctly in the Planet view
+    Building Assets are now centered instead of being anchored to the top right corner.
+    Improve tooltip for using a bypass when unable to do so
+    Fix Armies tooltip missing the actual upkeep and only showing its details
+    Fix overlap in Outliner's army entries
+    All District Backgrounds assets now share the same height
+    Fixed some inconsistent highlighting in tooltips of the topbar
+    Large species selection buttons in the species list will no work even when hovering over some other tooltip triggering UI element inside the button.
+
+Modding​
+
+    Add district_limit to buildings
+    Console commands now use country index instead of country ID, making them easier to use
+    Add displace_pop_amount effect that simply raises on_pop_displaced
+    Add research speed and draw chance modifiers for tech types (rare, dangerous, insight, custom)
+    Added a new ignore_ftl_inhibitors flag for the country type. Setting this to true, would enable that country type to ignore FTL Inhibitors.
+    It is now possible to override the Icon for the dynamically generated modifiers by adding a [modifierName]_icon entry in the localization.
+    Added on_queued, on_unqueued, on_built effects for district specializations
+    Added a capital_tier parameter for capital building and an associated planet scope trigger.
+    Refactored the has_x_capital scripted triggers to account for capital building tiers
+    Added ship_reactor_power_add/mult modifiers
+    The num_empires trigger now correctly counts the number of empires instead of the number of fallen empires. Whoops.
+    Added automated_workforce support to the num_assigned_jobs trigger
+    Added the habitability_ceil_uncapped_add modifier, allowing species that benefit from the species_has_uncapped_habitability_on_planet game rule to have habitability above the HABITABILITY_CEIL_UNCAPPED define.
+    Added overlay_icons for districts which displays sprites overlaid on the district icon.
+    Added support overrides for district grid boxes and district backgrounds
+    Add <district_type>_max_mult modifiers and rename <district_type>_max to <district_type>_max_add
+    Added federation_modifier option to crisis perks.
+    Buildings, districts and district specializationss don't need triggered descs for job descriptions, they are now automatically generated
+    Fixed create leader effects not adding traits in some cases if randomize_traits is true.
+    Create leader effects now correctly add pending trait selections if randomize_traits is false.
+    Create leader effects no longer ignore levels in the traits list if randomize_traits is false.
+    traits in the create leader effects now support random_negative and random_common.
+    No longer check prerequisites for traits in create leader effects (except for random traits).
+    Re-added support for "add_trait = <trait>" syntax for leaders.
+
+
